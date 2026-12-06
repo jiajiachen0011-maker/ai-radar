@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Radar · 模型情报站</title>
+<meta name="description" content="每日 AI 模型价格/上下文/上下线变更情报">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+background:#f6f7f9;color:#1a1a1a}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid #e3e5e8}
+.meta{color:#666;font-size:13px;margin-bottom:24px}
+.card{background:#fff;border:1px solid #e3e5e8;border-radius:10px;padding:22px 24px;margin-bottom:18px}
+.card h3{margin:0 0 8px;font-size:16px}
+a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}
+.badge{display:inline-block;background:#e6f4ea;color:#137333;border-radius:10px;padding:1px 8px;font-size:12px;margin-left:6px}
+.badge.new{background:#e8f0fe;color:#0969da}.badge.price{background:#fef7e0;color:#a54800}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #e3e5e8;padding:7px 10px;text-align:left}th{background:#f0f2f4}
+pre{background:#f6f8fa;padding:12px;border-radius:6px;overflow-x:auto;font-size:13px}
+code{background:#f0f2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+ul{padding-left:22px}li{margin:5px 0}
+footer{color:#888;font-size:13px;text-align:center;padding:30px 0;border-top:1px solid #e3e5e8;margin-top:30px}
+</style></head><body><div class="wrap">
+<span class="badge new">新增 1</span><span class="badge price">下线 8</span><span class="badge price">调价 6</span>
+<div class="meta">2026-12-06 08:31 2026-12-06 08:31</div>
+<div class="card"><h2>一句话结论</h2>
+<p>老模型批量清退、价格结构向输出端倾斜，旧型号用户需尽快迁移。</p>
+<h2>关键变化</h2>
+<ul>
+<li>平台一次性下线 8 个模型，其中 5 个 Mistral 老型号、3 个 OpenAI 早期型号(gpt-4、gpt-3.5-turbo-0613、gpt-3.5-turbo-16k)，意味着上一代旗舰和早期对话模型已进入正式退役阶段，长尾目录在收缩。</li>
+<li>新增 stealth/tinsel-alpha，上下文 1,048,576 token（1M），输入输出均免费，属于典型的“隐身测试版”投放，通常用于上线前收集真实流量表现。</li>
+<li>openai/gpt-oss-20b 降价至 $0.03/$0.13（输入降约 82%、输出降约 64%），把 20B 级开源权重模型推到平台最低价区间，低价档竞争进一步加剧。</li>
+<li>kimi-k3.1-pro 输入价保持 $0.253 不变、输出价从 $8.8 降至 $8.1（约 -8%），是头部高价模型少见的单向让利，指向长输出场景的争夺。</li>
+<li>deepseek-v4-pro 输入价从 $0.6052 升至 $0.89（约 +47%）、输出价基本持平，与 deepseek-v4-flash 的输入涨价同向，DeepSeek 系在提高提示词侧的定价权重。</li>
+<li>混合方向调价明显：deepseek-v4-flash-0731（输入 +31%、输出 -33%）、deepseek-chat（输入 +24%、输出 -13%）、qwen3.6-35b-a3b（两端约 -8%），说明计价结构正从“按输入计费”向“按输出计费”的负载结构移动。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>仍调用 gpt-4、gpt-3.5-turbo-16k、mistral-large 或 mixtral-8x22b 等已下线型号的团队，应立刻核对路由配置并迁移，否则请求会直接失败。</li>
+<li>以长 prompt、少输出为主的业务（RAG、文档摘要、分类）在 deepseek-v4-pro / deepseek-chat / deepseek-v4-flash 上成本会上升，建议重算单请求成本，或改走 qwen3.6-35b-a3b、gpt-oss-20b 这类降价的下沉档位。</li>
+<li>以长文生成为主的业务（写作、代码生成、Agent 多轮）本次普遍受益，尤其 gpt-oss-20b 与 kimi-k3.1-pro，可考虑将部分负载下沉或切换。</li>
+<li>有 1M 上下文或超长文档需求的团队，可在免费窗口内对 stealth/tinsel-alpha 做小流量评测，但不要写入生产依赖：隐身模型随时可能改名、改价或下线，且免费期通常不含稳定性承诺。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格</th><th>为什么值得注意</th></tr>
+<tr><td>stealth/tinsel-alpha</td><td>1,048,576 token</td><td>$0 / $0（免费）</td><td>唯一的 1M 上下文新增项，且免费开放，通常是正式发布前的探路版本；匿名身份意味着无法确认能力来源与数据条款，适合做能力评估，不适合直接进生产</td></tr>
+</table>
+<p>其余为下线与调价动作，本次无其他新增模型。</p></div>
+<footer>AI Radar · 数据源 OpenRouter 公开 API · 每日自动更新</footer>
+</div></body></html>

@@ -1,0 +1,123 @@
+{
+ "at": "2026-12-06T00:30:05.242068+00:00",
+ "events": [
+  {
+   "type": "added",
+   "id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha",
+   "context": 1048576,
+   "in": 0.0,
+   "out": 0.0,
+   "free": true,
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "mistralai/devstral-2512",
+   "name": "Mistral: Devstral 2 2512",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "mistralai/mistral-saba",
+   "name": "Mistral: Saba",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "mistralai/mistral-large-2407",
+   "name": "Mistral Large 2407",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "mistralai/mixtral-8x22b-instruct",
+   "name": "Mistral: Mixtral 8x22B Instruct",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "mistralai/mistral-large",
+   "name": "Mistral Large",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "openai/gpt-3.5-turbo-0613",
+   "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "openai/gpt-3.5-turbo-16k",
+   "name": "OpenAI: GPT-3.5 Turbo 16k",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "removed",
+   "id": "openai/gpt-4",
+   "name": "OpenAI: GPT-4",
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "name": "MoonshotAI: Kimi K3.1 Pro",
+   "old_in": 0.253,
+   "new_in": 0.253,
+   "old_out": 8.8,
+   "new_out": 8.1,
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "old_in": 0.0458,
+   "new_in": 0.06,
+   "old_out": 0.27,
+   "new_out": 0.18,
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "qwen/qwen3.6-35b-a3b",
+   "name": "Qwen: Qwen3.6 35B A3B",
+   "old_in": 0.117,
+   "new_in": 0.107,
+   "old_out": 0.875,
+   "new_out": 0.805,
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "old_in": 0.6052,
+   "new_in": 0.89,
+   "old_out": 1.5075,
+   "new_out": 1.5069,
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "openai/gpt-oss-20b",
+   "name": "OpenAI: gpt-oss-20b",
+   "old_in": 0.17,
+   "new_in": 0.03,
+   "old_out": 0.36,
+   "new_out": 0.13,
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "deepseek/deepseek-chat",
+   "name": "DeepSeek: DeepSeek V3",
+   "old_in": 0.2574,
+   "new_in": 0.32,
+   "old_out": 1.0287,
+   "new_out": 0.89,
+   "at": "2026-12-06T00:30:05.242068+00:00"
+  }
+ ]
+}
