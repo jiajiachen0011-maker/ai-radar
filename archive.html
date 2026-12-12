@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Radar · 历史归档</title><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+background:#f6f7f9;color:#1a1a1a}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid #e3e5e8}
+.meta{color:#666;font-size:13px;margin-bottom:24px}
+.card{background:#fff;border:1px solid #e3e5e8;border-radius:10px;padding:22px 24px;margin-bottom:18px}
+.card h3{margin:0 0 8px;font-size:16px}
+a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}
+.badge{display:inline-block;background:#e6f4ea;color:#137333;border-radius:10px;padding:1px 8px;font-size:12px;margin-left:6px}
+.badge.new{background:#e8f0fe;color:#0969da}.badge.price{background:#fef7e0;color:#a54800}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #e3e5e8;padding:7px 10px;text-align:left}th{background:#f0f2f4}
+pre{background:#f6f8fa;padding:12px;border-radius:6px;overflow-x:auto;font-size:13px}
+code{background:#f0f2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+ul{padding-left:22px}li{margin:5px 0}
+footer{color:#888;font-size:13px;text-align:center;padding:30px 0;border-top:1px solid #e3e5e8;margin-top:30px}
+</style></head><body><div class="wrap">
+<h1>历史归档</h1><div class="meta">共 11 期</div>
+<div class="card"><h3>2026-12-12</h3><div class="meta">2026-12-12</div><h2>一句话结论  </h2>
+<p>OpenRouter平台新增2个模型并调整17个模型定价，移除10个旧版本模型。</p>
+<h2>关键变化  </h2>
+<p>1. <strong>新增GPT-6.3-astra系列</strong>，支持105万token上下文，输入输出价格分别为$8.0/$40.0和$4.0/$20.0，表明平台在扩展OpenAI模型生态。</p>
+<p>2. <strong>17个模型价格调整</strong>，部分模型输入输出价格下降（如minimax/m3.1-flash），但部分模型输出价格大幅上涨（如moonshotai/kimi-pro-latest从$24.46→$8.1523输入，$40→$3.41输出），可能影响成本结构。</p>
+<p>3. <strong>移除多个GPT-5系模型</strong>，包括不同版本和batch模式，释放资源的同时需注意替代方案衔接。</p>
+<p>4. <strong>Context长度缩减</strong>，inclusionai/ling-3.2-flash从1048576→262144，可能限制长文本处理能力，需检查应用适配性。</p>
+<h2>对使用者的影响  </h2>
+<ul>
+<li><strong>成本敏感用户</strong>需关注输入输出价格调整，重新计算预算，如moonshotai/kimi-pro-latest输出价格下调可能降低使用成本。</li>
+<li><strong>依赖GPT-5系模型的开发者</strong>需迁移至GPT-6.3系列或寻找其他替代模型。</li>
+<li><strong>需处理长文本的应用场景</strong>应检查inclusionai/ling-3.2-flash的上下文限制是否符合需求。</li>
+</ul>
+<h2>值得关注的新模型  </h2>
+<table>
+<tr><th>模型</th><th>上下文（token）</th><th>价格（输入/输出 $/百万token）</th><th>为什么值得注意</th></tr>
+<tr><td>openai/gpt-6.3-astra</td><td>1050000</td><td>8.0/40.0</td><td>OpenAI最新模型，性价比较高</td></tr>
+<tr><td>openai/gpt-6.3-astra:batch</td><td>1050000</td><td>4.0/20.0</td><td>批量模式价格显著降低，适合企业级</td></tr>
+</table></div>
+<div class="card"><h3>2026-12-11</h3><div class="meta">2026-12-11</div><h2>一句话结论</h2>
+<p>过去 24 小时以价格调整为主,21 个模型价格变动,DeepSeek、GLM 系降价幅度大,Kimi 系输出价大幅上涨,无新增模型。</p>
+<h2>关键变化</h2>
+<ul>
+<li><strong>DeepSeek 系大幅降价</strong>:deepseek-pro-latest 输出价从 $4.4 降至 $0.4158(约 90% 降幅),v4-pro-0813 输入价反向上涨至 $0.55;说明该系列正处于激烈价格战,旗舰 Pro 档降价最狠。</li>
+<li><strong>Z.ai GLM-5.1 降价</strong>:输入 $1.4→$0.9394,输出 $4.4→$2.9524,主力模型性价比提升,与 GLM-5.1:tee 微涨形成对比。</li>
+<li><strong>Kimi 系输出价激增</strong>:kimi-pro-latest 输出价 $8.15→$24.46(约 3 倍),kimi-latest 输出价 $12.29→$15.9,推理/长输出成本显著上升。</li>
+<li><strong>Qwen 多款降价</strong>:qwen4-35b-a3b 输入降 60%、gemma-4-26b 输入降 57%,中小参数开源模型竞争白热化。</li>
+<li><strong>上下文扩展</strong>:inclusionai/ling-3.2-flash 上下文从 262K 扩至 1M,支持超长文档/代码场景。</li>
+<li><strong>移除模型</strong>:particle-ai/particle-1:free(免费档)与 tencent/hy4-preview 下架,测试性渠道收缩。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li><strong>DeepSeek/GLM 重度用户</strong>:可评估迁移至降价后的 deepseek-pro-latest 与 GLM-5.1,输入+输出综合成本大幅下降。</li>
+<li><strong>Kimi 长输出任务用户</strong>:注意输出价上涨约 3 倍,生成式长文/代码场景需重新核算成本,考虑替代。</li>
+<li><strong>依赖下架模型的用户</strong>:particle-1:free 与 hy4-preview 已不可用,需提前切换到可用替代(如 tencent/hy4 本身仍在但已降价约 50%)。</li>
+<li><strong>长上下文需求</strong>:如需超长输入,ling-3.2-flash 现已支持 1M 上下文。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<p>本次无新增模型。</p></div>
+<div class="card"><h3>2026-12-09</h3><div class="meta">2026-12-09</div><h2>一句话结论</h2>
+<p>新模型加入，价格调整，上下文限制有所变化。</p>
+<h2>关键变化</h2>
+<p>1. 新增了15个模型，包括Meta的Muse-ember-1.1免费版和思必巧的Gemini-3.1等。</p>
+<p>2. 部分模型价格上调，如Qwen-3.8-27b、Z-ai/Glm-5.1等。</p>
+<p>3. 上下文限制调整，如Nvidia/Nemotron-3.5和Mistralai/Mistral-Small-3.2等。</p>
+<h2>对使用者的影响</h2>
+<p>1. 用户需关注新模型的上下文和价格，以便调整使用策略。</p>
+<p>2. 需根据实际需求关注价格调整的模型，选择性价比更高的服务。</p>
+<p>3. 某些模型的上下文限制增加，根据任务需求进行模型匹配。</p>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格</th><th>为什么值得注意</th></tr>
+<tr><td>Meta/Muse-ember-1.1</td><td>1048576</td><td>免费</td><td>免费提供的大型语言模型</td></tr>
+<tr><td>Qwen/Qwen4-35b-a3b</td><td>1048576</td><td>$0.29</td><td>中等价格的中型模型</td></tr>
+<tr><td>Google/Gemini-nano-banana-3</td><td>131072</td><td>$7.5</td><td>大型模型，价格昂贵但功能全面</td></tr>
+</table></div>
+<div class="card"><h3>2026-12-07</h3><div class="meta">2026-12-07</div><h2>一句话结论</h2>
+<p>价格分化：DeepSeek 输入涨价，GLM 与 Gemma 输出降价。</p>
+<p>价格单位：美元/百万 token。</p>
+<h2>关键变化</h2>
+<ul>
+<li>z-ai/glm-5.3-flash 输入由 $0.15 降至 $0.0356、输出由 $0.5 降至 $0.0815，降幅显著，利于高吞吐轻量调用降本。</li>
+<li>google/gemma-3-27b-it 输入维持 $0.08、输出由 $0.45 降至 $0.16，输出成本下降约 64%，更适合输出密集型任务。</li>
+<li>deepseek/deepseek-v3.2 输入由 $0.259 升至 $0.28、输出由 $0.8 降至 $0.42，输入略涨但输出降约 48%，整体更偏向生成场景。</li>
+<li>openai/gpt-5.6-sol 输入由 $5.0 升至 $5.5、输出由 $30.0 升至 $33.0，均上涨 10%，高端模型调用成本抬升。</li>
+<li>deepseek/deepseek-pro-latest 与 deepseek/deepseek-v4-pro-0813 输入均由 $0.1307 升至 $0.3、输出维持 $4.4，输入成本约增 130%，长提示词场景需重点关注。</li>
+<li>qwen/qwen3.6-35b-a3b 输入由 $0.107 升至 $0.12、输出由 $0.805 升至 $0.9，均小幅上调，性价比略有下降。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>高频输入或长上下文用户应重算 DeepSeek Pro 系列成本，优先压缩提示词、启用缓存或评估替代模型。</li>
+<li>输出密集型应用可评估 GLM-5.3-flash 与 Gemma-3-27B-it，降价后单位生成成本明显降低。</li>
+</ul></div>
+<div class="card"><h3>2026-12-06</h3><div class="meta">2026-12-06</div><h2>一句话结论</h2>
+<p>老模型批量清退、价格结构向输出端倾斜，旧型号用户需尽快迁移。</p>
+<h2>关键变化</h2>
+<ul>
+<li>平台一次性下线 8 个模型，其中 5 个 Mistral 老型号、3 个 OpenAI 早期型号(gpt-4、gpt-3.5-turbo-0613、gpt-3.5-turbo-16k)，意味着上一代旗舰和早期对话模型已进入正式退役阶段，长尾目录在收缩。</li>
+<li>新增 stealth/tinsel-alpha，上下文 1,048,576 token（1M），输入输出均免费，属于典型的“隐身测试版”投放，通常用于上线前收集真实流量表现。</li>
+<li>openai/gpt-oss-20b 降价至 $0.03/$0.13（输入降约 82%、输出降约 64%），把 20B 级开源权重模型推到平台最低价区间，低价档竞争进一步加剧。</li>
+<li>kimi-k3.1-pro 输入价保持 $0.253 不变、输出价从 $8.8 降至 $8.1（约 -8%），是头部高价模型少见的单向让利，指向长输出场景的争夺。</li>
+<li>deepseek-v4-pro 输入价从 $0.6052 升至 $0.89（约 +47%）、输出价基本持平，与 deepseek-v4-flash 的输入涨价同向，DeepSeek 系在提高提示词侧的定价权重。</li>
+<li>混合方向调价明显：deepseek-v4-flash-0731（输入 +31%、输出 -33%）、deepseek-chat（输入 +24%、输出 -13%）、qwen3.6-35b-a3b（两端约 -8%），说明计价结构正从“按输入计费”向“按输出计费”的负载结构移动。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>仍调用 gpt-4、gpt-3.5-turbo-16k、mistral-large 或 mixtral-8x22b 等已下线型号的团队，应立刻核对路由配置并迁移，否则请求会直接失败。</li>
+<li>以长 prompt、少输出为主的业务（RAG、文档摘要、分类）在 deepseek-v4-pro / deepseek-chat / deepseek-v4-flash 上成本会上升，建议重算单请求成本，或改走 qwen3.6-35b-a3b、gpt-oss-20b 这类降价的下沉档位。</li>
+<li>以长文生成为主的业务（写作、代码生成、Agent 多轮）本次普遍受益，尤其 gpt-oss-20b 与 kimi-k3.1-pro，可考虑将部分负载下沉或切换。</li>
+<li>有 1M 上下文或超长文档需求的团队，可在免费窗口内对 stealth/tinsel-alpha 做小流量评测，但不要写入生产依赖：隐身模型随时可能改名、改价或下线，且免费期通常不含稳定性承诺。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格</th><th>为什么值得注意</th></tr>
+<tr><td>stealth/tinsel-alpha</td><td>1,048,576 token</td><td>$0 / $0（免费）</td><td>唯一的 1M 上下文新增项，且免费开放，通常是正式发布前的探路版本；匿名身份意味着无法确认能力来源与数据条款，适合做能力评估，不适合直接进生产</td></tr>
+</table>
+<p>其余为下线与调价动作，本次无其他新增模型。</p></div>
+<div class="card"><h3>2026-12-05</h3><div class="meta">2026-12-05</div><h2>一句话结论</h2>
+<p>谷歌系全面涨价,主流老模型集中下架,免费长上下文模型大量上新。</p>
+<h2>关键变化</h2>
+<ul>
+<li>google/gemini-carbon、gemini-4-carbon、gemini-4-argon 输入输出价格全部翻倍(含 batch 版本),意味着谷歌系推理成本整体抬升,相关调用方预算需重估。</li>
+<li>下架名单包含 google/gemini-2.5-flash、gemini-2.5-pro、moonshotai/kimi-k2-0905 等曾广泛使用的型号,意味着老一代主力模型正在被平台清理,依赖方须尽快迁移。</li>
+<li>新增 5 个 FREE 模型(~recursive/flint-latest、flint-v1.1、scaledown/toolcall 等),上下文均为 256K–1M,意味着零成本长文本/工具调用场景出现新选项。</li>
+<li>新增模型带有明显的分层定价:anthropic/claude-mythos-5 系列($8–$10/$40–$50)与 openai/gpt-5.6-cyber($12.5/$75)定位高端,deepseek-v4.1-flash-1017:tee 与 z-ai/glm-5.3-flash:tee 则走低价路线,意味着厂商在用价格带区分产品定位。</li>
+<li>deepseek-pro-latest 输出价从 $5.0 降至 $4.4,但输入价从约 $0.10 升至 $0.13;z-ai/glm-5.3-flash 输入价从 $0.0356 涨至 $0.15(约 4 倍),意味着部分"低价"模型实际在涨价,需逐条核对计费。</li>
+<li>上下文调整有升有降:stepfun/step-5 扩至 1M,但 ricursiveai/ripple-65b-preview 从 1M 砍到 128K、nvidia/nemotron-3.5-lightning 从 1M 砍到 256K,意味着长窗口并非只增不减,选型时需以当前值为准。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>使用 gemini-carbon / gemini-4-carbon / gemini-4-argon 及其 batch 版本的团队:成本直接翻倍,应重新核算调用量并评估是否切换至 deepseek-v4.1-flash、z-ai/glm-5.3-flash 等仍具价格优势的型号。</li>
+<li>依赖 gemini-2.5-flash/pro、kimi-k2-0905、o4-mini:batch、gpt-4-turbo:batch 等被移除模型的服务:需在失效前完成替代模型迁移与回归测试。</li>
+<li>有长上下文或批量评测需求的用户:可优先评估 recursive/flint-latest、scaledown/toolcall 等免费长窗口模型,以及 deepseek-v4.1-flash-1017:tee 这类低价 tee 版本,用于成本敏感场景。</li>
+<li>所有使用者:价格变更多达 41 项,建议定期同步价目表,尤其关注 z-ai/glm-5.3-flash 这类涨幅显著的型号。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格(输入/输出,美元/百万 token)</th><th>为什么值得注意</th></tr>
+<tr><td>anthropic/claude-mythos-5.2</td><td>1M</td><td>$8.0 / $40.0</td><td>mythos 系列最新迭代,价格略低于 5/5.1,定位高端旗舰,需关注实际能力表现</td></tr>
+<tr><td>openai/gpt-5.6-cyber</td><td>400K</td><td>$12.5 / $75.0</td><td>本次最贵新增型号,命名指向网络安全垂直场景,单价显著高于同批模型</td></tr>
+<tr><td>anthropic/claude-mythos-5 / 5.1</td><td>1M</td><td>$10.0 / $50.0</td><td>同批上架三个 mythos 型号,形成完整版本梯度,适合做横向对比</td></tr>
+<tr><td>qwen/qwen4-35b-a3b</td><td>1M</td><td>$0.06 / $0.36</td><td>MoE 架构,1M 上下文下价格极低,性价比</td></tr>
+</table></div>
+<div class="card"><h3>2026-12-01</h3><div class="meta">2026-12-01</div><h2>一句话结论</h2>
+<p>六新九移十三调，深度求索降价，谷歌上线三模型</p>
+<h2>关键变化</h2>
+<ul>
+<li>Google 新增三款 Gemini 最新模型，上下文均 1M，价格递增，意味着高端模型阵营扩容。</li>
+<li>DeepSeek 多个模型价格大幅下调，输入最低至 $0.02/百万 token，意味着长上下文推理成本骤降。</li>
+<li>月之暗面 kimi-pro-latest 上线，上下文 1M，输入仅 $0.2403/百万 token，意味着低价长上下文竞争加剧。</li>
+<li>StepFun step-5 正式版新增，上下文 1M，同时 step-5-preview 上下文缩至 262144，意味着预览版长上下文能力被收回。</li>
+<li>9 个模型被移除，包括 nex-agi 全系和 moondream 预览等，意味着这些模型停止服务，用户需切换替代。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>使用 DeepSeek 降价模型的用户：应立即切换至新价格，大幅降低推理成本。</li>
+<li>依赖 step-5-preview 长上下文的用户：需评估上下文缩短影响，迁移至 step-5 或其他 1M 模型。</li>
+<li>被移除模型（如 nex-agi、moondream）的用户：需尽快寻找替代模型，避免服务中断。</li>
+<li>关注 Google Gemini 新系列的用户：可测试高端场景，但成本较高，需权衡预算。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格 (in/out)</th><th>为什么值得注意</th></tr>
+<tr><td>~google/gemini-hydrogen-latest</td><td>1048576</td><td>$1.5/$7.5</td><td>Google 新高端系列入门款，1M 上下文，定位高性价比旗舰</td></tr>
+<tr><td>~google/gemini-carbon-latest</td><td>1048576</td><td>$2.0/$10.0</td><td>Google 新高端系列中档，价格适中，适合中等负载长上下文</td></tr>
+<tr><td>~google/gemini-neon-latest</td><td>1048576</td><td>$3.0/$15.0</td><td>Google 新高端系列顶配，性能最强，成本最高</td></tr>
+<tr><td>~moonshotai/kimi-pro-latest</td><td>1048576</td><td>$0.2403/$8.1523</td><td>输入成本极低，1M 上下文，长上下文场景高性价比之选</td></tr>
+<tr><td>~stepfun/step-5</td><td>1000000</td><td>$1.0/$2.7</td><td>正式版 1M 上下文，价格均衡，替代预览版的长上下文需求</td></tr>
+<tr><td>~inclusionai/ling-3.2-air</td><td>262144</td><td>$0.5/$1.0</td><td>价格低廉，适合短上下文低成本任务</td></tr>
+</table></div>
+<div class="card"><h3>2026-11-30</h3><div class="meta">2026-11-30</div><h2>一句话结论</h2>
+<p>GLM 三款齐降价，DeepSeek Flash 输出近翻倍，Kimi K2 下架。</p>
+<h2>关键变化</h2>
+<ul>
+<li><strong>Z.ai GLM 系列集体降价</strong>：glm-5.3-flash 输入 $0.15→$0.105（约 -30%）、输出 $0.5→$0.34（约 -32%）；glm-4.7 输入 $0.6→$0.4（约 -33%）、输出 $2.2→$1.75（约 -20%），明显是以价换量的策略信号。</li>
+<li><strong>DeepSeek v4-flash-latest 输出价格近乎翻倍</strong>：$0.136→$0.27（约 +98%），输入微升（$0.0453→$0.0456），是该轮变动中最大的实质涨价。</li>
+<li><strong>deepseek-v4-pro 仅微调</strong>：输入 $0.89→$0.8812（约 -1%），输出不变，可视为无实际影响。</li>
+<li><strong>glm-latest 输出微降</strong>：$1.4→$1.32（约 -6%），输入基本持平；"latest" 类命名通常随快照更新调价，实际指向性较弱。</li>
+<li><strong>moonshotai/kimi-k2 被移除</strong>：该模型已不可通过 OpenRouter 调用，属于供给端收缩。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li><strong>重度调用 deepseek-v4-flash 的用户</strong>：输出成本接近翻倍，若输出量大应重新核算账单，可评估 glm-5.3-flash（$0.105/$0.34）等降价替代品。</li>
+<li><strong>依赖 Kimi K2 的用户</strong>：该入口已失效，需迁移至其他模型或供应商，注意检查现有 pipeline 中的模型名。</li>
+<li><strong>GLM 用户</strong>：降价窗口已开启，尤其 glm-4.7 输入降幅最大，成本敏感型任务可考虑切换或加大用量。</li>
+<li><strong>价格监控/路由工具维护者</strong>：需同步更新 6 条模型配置（5 个价格 + 1 个移除），避免按旧价计费。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<p>本次无。</p></div>
+<div class="card"><h3>2026-11-29</h3><div class="meta">2026-11-29</div><h2>一句话结论</h2>
+<p>多家模型调价，GLM-5.2 输入价暴跌至 $0.007 最抢眼。</p>
+<h2>关键变化</h2>
+<ul>
+<li>z-ai/glm-5.2 输入价从 $0.62 降至 $0.007(约 -99%),输出价却从 $2.42 升至 $6.8,定价结构大幅重构，疑似转向“低输入、高输出”策略。</li>
+<li>openai/gpt-oss-20b 输入价 $0.03→$0.075、输出 $0.13→$0.3,约涨 1.3 倍，低价优势明显收窄。</li>
+<li>moonshotai/kimi-k3.1-pro 双向小幅涨价(输入 $0.24→$0.253,输出 $8.40→$8.8),幅度温和。</li>
+<li>deepseek/deepseek-v4-flash-0731 输出价 $0.3→$0.27,deepseek-r1-0528 输入 $0.571→$0.5、输出 $2.286→$2.18,DeepSeek 系整体小幅降价，性价比提升。</li>
+<li>reflection/beam-1.0-501b-a23b 输入价 $0.25→$0.3,输出不变，小幅上调。</li>
+<li>qwen/qwen3.5-9b 双向涨约 10-14%,小模型成本上升。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>重输入型工作流(长上下文、大量文档投喂)可优先评估 GLM-5.2,输入成本近乎归零；但输出密集场景需注意其输出价已不便宜。</li>
+<li>使用 gpt-oss-20b 做低成本批量任务的用户应重算成本，必要时对比 deepseek-v4-flash-0731(输出降价)。</li>
+<li>DeepSeek 用户(r1-0528、v4-flash)可趁降价窗口加大用量，无需变更架构。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<p>本次无</p></div>
+<div class="card"><h3>2026-11-28</h3><div class="meta">2026-11-28</div><h2>一句话结论</h2>
+<p>新增长上下文低价模型，免费层收缩，价格分化加剧。</p>
+<h2>关键变化</h2>
+<ul>
+<li>新增 9 个模型，Ling-3.2-flash 以 1,048,576 上下文和 $0.3/$0.9 入场，Kimi K2 系列补齐 262K/131K 上下文，意味着长上下文与中端价格带选择增加。</li>
+<li>Ling-3.2-flash:free 被移除而付费版上架，意味着该模型免费入口关闭，依赖免费版的调用需迁移。</li>
+<li>17 个价格变更中，Inkling-2-small、MiniMax-M3.1-flash、DeepSeek-V4-Flash-Vision-Exp、Qwen3.5-9B 等明显降价，意味着成本敏感型任务可重新比价。</li>
+<li>DeepSeek-V4.1-flash 输出价 $0.2028->$0.567，GLM-5.3-flash、Qwen3.5-397B-A17B、Kimi K2.5 等上调，意味着部分输出密集型任务成本上升。</li>
+<li>上下文两处小幅下调：Qwen3.8-2.4T-A95B 至 1,000,000，GLM-4.6 至 202,752，意味着超长上下文边界需复核。</li>
+<li>unbiased/pareto 多版本及 Qwen3-235B-A22B-Thinking-2507 移除，意味着旧型号/预览版本收敛，依赖者需迁移。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>长上下文与多模态选型应评估 Ling-3.2-flash 和 LingSante-3.1-air-vl：前者适合 1M 上下文低成本场景，后者适合低价视觉调用，但需实测质量。</li>
+<li>可异步的批量任务可关注 Mistral batch 系列，输入价低至 $0.075；实时业务不要按 batch 价格估算成本。</li>
+<li>输出价上涨的 DeepSeek-V4.1-flash、GLM-5.3-flash、Kimi K2.5 等需重算预算，降价模型可优先替换非关键任务。</li>
+<li>使用 Ling-3.2-flash:free、Qwen3-235B-A22B-Thinking-2507、unbiased/pareto 旧版，或接近上下文上限的调用，需迁移、降级或拆分请求。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格</th><th>为什么值得注意</th></tr>
+<tr><td>inclusionai/ling-3.2-flash</td><td>1,048,576</td><td>$0.30 / $0.90</td><td>本次新增中上下文最大，价格处于较低档，适合长上下文低成本场景评估。</td></tr>
+<tr><td>moonshotai/kimi-k2-0905</td><td>262,144</td><td>$0.60 / $2.50</td><td>Kimi K2 系列中上下文高于基础版，输出价 $2.5，适合中高上下文任务比价。</td></tr>
+<tr><td>inclusionai/lingsante-3.1-air-vl</td><td>131,072</td><td>$0.06 / $0.18</td><td>本次新增中明确的 VL 模型，输入/输出价很低，适合视觉任务成本测试。</td></tr>
+<tr><td>tngtech/deepseek-r1t2-chimera</td><td>131,072</td><td>$1.00 / $2.625</td><td>名称指向 DeepSeek R1T2 方向，价格偏高，适合作为推理类模型补充评估。</td></tr>
+<tr><td>moonshotai/kimi-k2</td><td>131,072</td><td>$0.57 / $2.30</td><td>基础版 Kimi K2，价格略低于 0905 版，适合不需要 262K 上下文的调用。</td></tr>
+<tr><td>mistralai/ministral-8b-2512:batch</td><td>262,144</td><td>$0.075 / $0.075</td><td>8B batch 模型，输入输出同价且低，适合轻量离线批处理。</td></tr>
+<tr><td>mistralai/mistral-small-2603:batch</td><td>262,144</td><td>$0.075 / $0.30</td><td>262K 上下文 batch 模型，输入价低，适合可异步的大上下文批处理。</td></tr>
+<tr><td>mistralai/codestral-2508:batch</td><td>256,000</td><td>$0.15 / $0.45</td><td>代码方向 batch 模型，适合离线代码生成/分析任务评估。</td></tr>
+<tr><td>mistralai/mistral-large-2512:batch</td><td>262,144</td><td>$0.25 / $0.75</td><td>大模型 batch 版本，适合对质量要求较高且可异步的批量任务。</td></tr>
+</table></div>
+<div class="card"><h3>2026-11-25</h3><div class="meta">2026-11-25</div><h2>一句话结论</h2>
+<p>平台集中下架 8 个路由类端点，Qwen3.5-9B 输入价涨 70%。</p>
+<h2>关键变化</h2>
+<ul>
+<li>下架的 8 个模型中，6 个是 OpenRouter 自营的路由/聚合端点（auto、auto-code、auto-beta、fusion、pareto-code、bodybuilder），指向平台正在收缩或重构自身智能路由产品线。</li>
+<li>第三方路由产品 typesafe/jev-router 与 nvidia/switchyard 同日下架，说明本轮清理不限于平台自营，合作方的路由端点也一并退出。</li>
+<li>qwen/qwen3.5-9b 输入价 $0.10→$0.17/百万 token（+70%），输出价维持 $0.25 不变，对输入密集型调用（长上下文、RAG）成本影响显著。</li>
+<li>deepseek/deepseek-v4-pro 价格微调：输入 $0.8332→$0.8214（约 -1.4%），输出 $1.5228→$1.5464（约 +1.5%），整体接近对冲，重输出负载成本略增。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>仍在调用 openrouter/auto 系列或其他已下架端点的用户：需尽快迁移到具体模型或替代路由方案，否则调用会失败。</li>
+<li>重度使用 qwen3.5-9b 且 prompt 较长的用户（RAG、长文档场景）：重新核算成本，必要时压缩上下文或换用同档替代模型。</li>
+<li>使用 deepseek-v4-pro 的用户：本次调价幅度约 ±1.5%，无需行动，</li>
+</ul></div>
+<footer><a href="index.html">&larr; 返回最新</a></footer>
+</div></body></html>

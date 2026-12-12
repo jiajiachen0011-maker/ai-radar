@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Radar · 模型情报站</title>
+<meta name="description" content="每日 AI 模型价格/上下文/上下线变更情报">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+background:#f6f7f9;color:#1a1a1a}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid #e3e5e8}
+.meta{color:#666;font-size:13px;margin-bottom:24px}
+.card{background:#fff;border:1px solid #e3e5e8;border-radius:10px;padding:22px 24px;margin-bottom:18px}
+.card h3{margin:0 0 8px;font-size:16px}
+a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}
+.badge{display:inline-block;background:#e6f4ea;color:#137333;border-radius:10px;padding:1px 8px;font-size:12px;margin-left:6px}
+.badge.new{background:#e8f0fe;color:#0969da}.badge.price{background:#fef7e0;color:#a54800}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #e3e5e8;padding:7px 10px;text-align:left}th{background:#f0f2f4}
+pre{background:#f6f8fa;padding:12px;border-radius:6px;overflow-x:auto;font-size:13px}
+code{background:#f0f2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+ul{padding-left:22px}li{margin:5px 0}
+footer{color:#888;font-size:13px;text-align:center;padding:30px 0;border-top:1px solid #e3e5e8;margin-top:30px}
+</style></head><body><div class="wrap">
+<span class="badge new">新增 2</span><span class="badge price">下线 10</span><span class="badge price">调价 17</span><span class="badge ">上下文 1</span>
+<div class="meta">2026-12-12 08:33 2026-12-12 08:33</div>
+<div class="card"><h2>一句话结论  </h2>
+<p>OpenRouter平台新增2个模型并调整17个模型定价，移除10个旧版本模型。</p>
+<h2>关键变化  </h2>
+<p>1. <strong>新增GPT-6.3-astra系列</strong>，支持105万token上下文，输入输出价格分别为$8.0/$40.0和$4.0/$20.0，表明平台在扩展OpenAI模型生态。</p>
+<p>2. <strong>17个模型价格调整</strong>，部分模型输入输出价格下降（如minimax/m3.1-flash），但部分模型输出价格大幅上涨（如moonshotai/kimi-pro-latest从$24.46→$8.1523输入，$40→$3.41输出），可能影响成本结构。</p>
+<p>3. <strong>移除多个GPT-5系模型</strong>，包括不同版本和batch模式，释放资源的同时需注意替代方案衔接。</p>
+<p>4. <strong>Context长度缩减</strong>，inclusionai/ling-3.2-flash从1048576→262144，可能限制长文本处理能力，需检查应用适配性。</p>
+<h2>对使用者的影响  </h2>
+<ul>
+<li><strong>成本敏感用户</strong>需关注输入输出价格调整，重新计算预算，如moonshotai/kimi-pro-latest输出价格下调可能降低使用成本。</li>
+<li><strong>依赖GPT-5系模型的开发者</strong>需迁移至GPT-6.3系列或寻找其他替代模型。</li>
+<li><strong>需处理长文本的应用场景</strong>应检查inclusionai/ling-3.2-flash的上下文限制是否符合需求。</li>
+</ul>
+<h2>值得关注的新模型  </h2>
+<table>
+<tr><th>模型</th><th>上下文（token）</th><th>价格（输入/输出 $/百万token）</th><th>为什么值得注意</th></tr>
+<tr><td>openai/gpt-6.3-astra</td><td>1050000</td><td>8.0/40.0</td><td>OpenAI最新模型，性价比较高</td></tr>
+<tr><td>openai/gpt-6.3-astra:batch</td><td>1050000</td><td>4.0/20.0</td><td>批量模式价格显著降低，适合企业级</td></tr>
+</table></div>
+<footer>AI Radar · 数据源 OpenRouter 公开 API · 每日自动更新</footer>
+</div></body></html>
