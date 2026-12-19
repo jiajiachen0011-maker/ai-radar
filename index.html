@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Radar · 模型情报站</title>
+<meta name="description" content="每日 AI 模型价格/上下文/上下线变更情报">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+background:#f6f7f9;color:#1a1a1a}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid #e3e5e8}
+.meta{color:#666;font-size:13px;margin-bottom:24px}
+.card{background:#fff;border:1px solid #e3e5e8;border-radius:10px;padding:22px 24px;margin-bottom:18px}
+.card h3{margin:0 0 8px;font-size:16px}
+a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}
+.badge{display:inline-block;background:#e6f4ea;color:#137333;border-radius:10px;padding:1px 8px;font-size:12px;margin-left:6px}
+.badge.new{background:#e8f0fe;color:#0969da}.badge.price{background:#fef7e0;color:#a54800}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #e3e5e8;padding:7px 10px;text-align:left}th{background:#f0f2f4}
+pre{background:#f6f8fa;padding:12px;border-radius:6px;overflow-x:auto;font-size:13px}
+code{background:#f0f2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+ul{padding-left:22px}li{margin:5px 0}
+footer{color:#888;font-size:13px;text-align:center;padding:30px 0;border-top:1px solid #e3e5e8;margin-top:30px}
+</style></head><body><div class="wrap">
+<span class="badge new">新增 7</span><span class="badge price">下线 1</span><span class="badge price">调价 29</span><span class="badge ">上下文 2</span>
+<div class="meta">2026-12-19 08:31 2026-12-19 08:31</div>
+<div class="card"><h2>一句话结论</h2>
+<p>谷歌 Gemini 系列密集更新, DeepSeek 与 Qwen 大幅降价, 平台价格战持续。</p>
+<h2>关键变化</h2>
+<ul>
+<li><strong>谷歌新增 Gemini Helium 系列</strong>:<code>gemini-helium</code>、<code>gemini-helium-latest</code> 及 <code>:batch</code> 变体同时上线(1M 上下文,$1.5/$7.5,批处理半价),说明谷歌在 OpenRouter 推进新一代大模型并支持批量推理。</li>
+<li><strong>Moonshot 新增 Kimi K3 TEE 变体</strong>:<code>kimi-k3:tee</code> 与 <code>kimi-latest:tee</code> 以 $1.85/$9.5 加入,TEE(可信执行环境)变体成为平台新模型标配趋势。</li>
+<li><strong>DeepSeek 全线降价</strong>:deepseek-v4-pro 从 $0.8882/$1.5082 降至 $0.8812/$1.5082(微调),v4-pro-0813 直接腰斩至 $0.66/$1.98,pro-latest/flash-latest 同步降价,输出价格普遍上调、输入大幅下调,结构性降价。</li>
+<li><strong>多家 Flash 级模型集体降价</strong>:Mistral 5 flash/nano、GLM-5.3-flash、Qwen3.8-27b(输入 $0.45→$0.06,降幅 87%)等普遍降价,轻量模型市场竞争加剧。</li>
+<li><strong>个别模型反向涨价</strong>:<code>meta/muse-glimmer-30b</code> 提价约 30-33%,<code>amazon/ergo-1.0:tee</code> 输入价上涨 33%,提示部分 TEE/私有化变体溢价仍存。</li>
+<li><strong>上下文窗口调整</strong>:NVIDIA Nemotron-3.5-lightning 从 1M 缩减至 256K(Gemma 31B TEE 反向扩大),说明该模型定位从长上下文转向效率场景。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li><strong>DeepSeek/Qwen/Mistral 用户</strong>:现在是低成本批量任务的最佳窗口期,建议重新评估现有模型选择,v4-pro 系列性价比已达新低。</li>
+<li><strong>依赖长上下文的用户</strong>:注意 nemotron-3.5-lightning 上下文缩减 75%,若在用需迁移或调整 prompt 策略。</li>
+<li><strong>企业/合规场景</strong>:TEE 变体(<code>:tee</code> 后缀)正在成为标准部署形态,关注 kimi-k3:tee 和未来更多厂商跟进。</li>
+<li><strong>价格监控者</strong>:<code>:latest</code> 别名模型(<code>deepseek-pro-latest</code>、<code>kimi-pro-latest</code> 等)跟随底层模型降价,使用别名的用户自动受益,但注意 kimi-pro-latest 输出价仍 $6.75 偏高。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格(in/out, $/百万 token)</th><th>为什么值得注意</th></tr>
+<tr><td><code>google/gemini-helium</code></td><td>1,048,576</td><td>$1.5 / $7.5</td><td>谷歌新一代主力模型,带 <code>:batch</code> 半价变体,1M 上下文+批处理支持</td></tr>
+<tr><td><code>moonshotai/kimi-k3:tee</code></td><td>1,048,576</td><td>$1.85 / $9.5</td><td>Kimi K3 的 TEE 变体,延续 <code>:tee</code> 可信执行趋势</td></tr>
+<tr><td><code>nex-agi/nex-ic</code></td><td>262,144</td><td>$0.6 / $2.4</td><td>Nex-AGI 新模型,256K 上下文中端定价</td></tr>
+<tr><td><code>amazon/ergo-1.0:batch</code></td><td>1,048,576</td><td>$0.5 / $1.5</td><td>亚马逊新模型,1M 上下文且批处理价为正价的 60%</td></tr>
+</table></div>
+<footer>AI Radar · 数据源 OpenRouter 公开 API · 每日自动更新</footer>
+</div></body></html>
