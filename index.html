@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Radar · 模型情报站</title>
+<meta name="description" content="每日 AI 模型价格/上下文/上下线变更情报">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+background:#f6f7f9;color:#1a1a1a}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid #e3e5e8}
+.meta{color:#666;font-size:13px;margin-bottom:24px}
+.card{background:#fff;border:1px solid #e3e5e8;border-radius:10px;padding:22px 24px;margin-bottom:18px}
+.card h3{margin:0 0 8px;font-size:16px}
+a{color:#0969da;text-decoration:none}a:hover{text-decoration:underline}
+.badge{display:inline-block;background:#e6f4ea;color:#137333;border-radius:10px;padding:1px 8px;font-size:12px;margin-left:6px}
+.badge.new{background:#e8f0fe;color:#0969da}.badge.price{background:#fef7e0;color:#a54800}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #e3e5e8;padding:7px 10px;text-align:left}th{background:#f0f2f4}
+pre{background:#f6f8fa;padding:12px;border-radius:6px;overflow-x:auto;font-size:13px}
+code{background:#f0f2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+ul{padding-left:22px}li{margin:5px 0}
+footer{color:#888;font-size:13px;text-align:center;padding:30px 0;border-top:1px solid #e3e5e8;margin-top:30px}
+</style></head><body><div class="wrap">
+<span class="badge new">新增 1</span><span class="badge price">调价 9</span>
+<div class="meta">2026-12-26 08:32 2026-12-26 08:32</div>
+<div class="card"><h2>一句话结论</h2>
+<p>OpenRouter 平台模型价格大幅下调，新增 Kimi K3.2 Flash，DeepSeek 系列降价显著。</p>
+<h2>关键变化</h2>
+<ul>
+<li>DeepSeek 多个 Flash 版本（v4.1-flash-1214、v4.1-flash-1017、v4.1-flash 等）输入价格减半或接近减半，输出价格也有所下调，意味着使用 DeepSeek 模型的推理成本显著降低。</li>
+<li>minimax/minimax-m3.1-flash 输入价格从 $0.15 降至 $0.075，输出价格从 $0.6 降至 $0.3，降幅达 50%，表明该模型性价比大幅提升。</li>
+<li>google/gemma-4-31b-it 输入价格从 $0.2 降至 $0.089，输出价格从 $0.4 降至 $0.148，降幅超过 50%，大幅降低了使用 Gemma 大模型的门槛。</li>
+<li>google/gemma-4-26b-a4b-it 价格微调下降，表明 Google 的中等规模模型也在优化成本结构。</li>
+<li>qwen/qwen3.5-397b-a17b 输入价格从 $0.45 升至 $0.5，输出价格从 $3.0 升至 $3.6，表明超大参数模型成本上升，可能反映其计算资源需求增加或定价策略调整。</li>
+<li>新增 moonshotai/kimi-k3.2-flash 模型，上下文窗口达 1048576 token，输入价格 $0.3，输出价格 $1.2，提供长上下文处理能力。</li>
+</ul>
+<h2>对使用者的影响</h2>
+<ul>
+<li>使用 DeepSeek 或 minimax 模型的用户应重新评估成本，现有工作负载可显著节省开支，建议检查账单以确认节省幅度。</li>
+<li>使用 Gemma 模型的用户可考虑迁移到更大参数版本（如 31b），因为价格大幅下降后，更大模型可能更具性价比。</li>
+<li>需要长上下文处理的用户可关注新增的 Kimi K3.2 Flash 模型，其 100 万 token 上下文窗口适合处理大量文档或长对话。</li>
+<li>使用 Qwen 超大模型的用户需注意成本上升，若预算有限，可考虑切换到其他降价模型或优化输入长度。</li>
+</ul>
+<h2>值得关注的新模型</h2>
+<table>
+<tr><th>模型</th><th>上下文</th><th>价格</th><th>为什么值得注意</th></tr>
+<tr><td>moonshotai/kimi-k3.2-flash</td><td>1048576 token</td><td>输入 $0.3 / 输出 $1.2</td><td>新增模型，提供超长上下文窗口（约 100 万 token），适合处理大量文本或长对话场景，价格适中，具有竞争力。</td></tr>
+</table></div>
+<footer>AI Radar · 数据源 OpenRouter 公开 API · 每日自动更新</footer>
+</div></body></html>

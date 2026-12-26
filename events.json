@@ -1,0 +1,105 @@
+{
+ "at": "2026-12-26T00:31:35.402189+00:00",
+ "events": [
+  {
+   "type": "added",
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "context": 1048576,
+   "in": 0.3,
+   "out": 1.2,
+   "free": false,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "old_in": 0.01,
+   "new_in": 0.02,
+   "old_out": 0.12,
+   "new_out": 0.1,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "old_in": 0.025,
+   "new_in": 0.027,
+   "old_out": 0.15,
+   "new_out": 0.163,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "minimax/minimax-m3.1-flash",
+   "name": "MiniMax: MiniMax M3.1 Flash",
+   "old_in": 0.15,
+   "new_in": 0.075,
+   "old_out": 0.6,
+   "new_out": 0.3,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "old_in": 0.098,
+   "new_in": 0.045,
+   "old_out": 0.294,
+   "new_out": 0.25,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "old_in": 0.01,
+   "new_in": 0.02,
+   "old_out": 0.12,
+   "new_out": 0.1,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "old_in": 0.13,
+   "new_in": 0.05,
+   "old_out": 0.59,
+   "new_out": 0.24,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "old_in": 0.0638,
+   "new_in": 0.0562,
+   "old_out": 0.1913,
+   "new_out": 0.1688,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "google/gemma-4-31b-it",
+   "name": "Google: Gemma 4 31B",
+   "old_in": 0.2,
+   "new_in": 0.089,
+   "old_out": 0.4,
+   "new_out": 0.148,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  },
+  {
+   "type": "price_change",
+   "id": "qwen/qwen3.5-397b-a17b",
+   "name": "Qwen: Qwen3.5 397B A17B",
+   "old_in": 0.45,
+   "new_in": 0.5,
+   "old_out": 3.0,
+   "new_out": 3.6,
+   "at": "2026-12-26T00:31:35.402189+00:00"
+  }
+ ]
+}
